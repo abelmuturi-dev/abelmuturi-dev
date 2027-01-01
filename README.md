@@ -155,36 +155,11 @@ See the [LIPAS README](https://github.com/abelmuturi-dev/LIPAS#readme) for usage
   Most of my work lives in private repositories. These are my public highlights.</sub>
 </p>
 
-<h2 align="center">⟨ MORE REPOSITORIES ⟩</h2>
-
-<table align="center">
-  <tr>
-    <td width="280" align="center"><b>📁 <a href="https://github.com/abelmuturi-dev/ralink-toolkit">ralink-toolkit</a></b><br/><sub>Python</sub></td>
-    <td width="280" align="center"><b>📁 <a href="https://github.com/abelmuturi-dev/LIPAS">LIPAS</a></b><br/><sub>Python</sub></td>
-  </tr>
-  <tr>
-    <td width="280" align="center"><b>📁 <a href="https://github.com/abelmuturi-dev/websec">websec</a></b><br/><sub>JavaScript</sub></td>
-    <td width="280" align="center"><b>📁 <a href="https://github.com/abelmuturi-dev/web-prefrences">web-prefrences</a></b><br/><sub>JavaScript</sub></td>
-  </tr>
-  <tr>
-    <td width="280" align="center"><b>📁 <a href="https://github.com/abelmuturi-dev/dogs">dogs</a></b><br/><sub>HTML</sub></td>
-    <td width="280" align="center"><b>📁 <a href="https://github.com/abelmuturi-dev/kiratu_shoes">kiratu_shoes</a></b><br/><sub>HTML</sub></td>
-  </tr>
-  <tr>
-    <td width="280" align="center"><b>📁 <a href="https://github.com/abelmuturi-dev/cv-builder">cv-builder</a></b><br/><sub>Python</sub></td>
-    <td width="280" align="center"><b>📁 <a href="https://github.com/abelmuturi-dev/Shoes_by_Fam">Shoes_by_Fam</a></b><br/><sub>Recently updated</sub></td>
-  </tr>
-</table>
-
 <p align="center">
   <a href="https://github.com/abelmuturi-dev?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES%20%E2%86%92-86efac?style=for-the-badge&logo=github&logoColor=white&labelColor=06150d" alt="View all repositories"/></a>
 </p>
 
 <h2 align="center">⟨ GITHUB ACTIVITY ⟩</h2>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/16a34a/abelmuturi-dev" width="100%" alt="Contribution graph for the last year"/>
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=abelmuturi-dev&theme=dark&hide_border=true&background=06150d&stroke=15803d&ring=86efac&fire=86efac&currStreakNum=FFFFFF&sideNums=d1fae5&currStreakLabel=4ade80&sideLabels=4ade80&dates=6b8f7a" alt="Streak stats"/>
